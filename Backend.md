@@ -3,7 +3,7 @@ Aufsetzen der DB mit OHDSI Daten in Windows (linux analog):
 1. Donwload PostgreSQL installer und installieren. https://content-www.enterprisedb.com/downloads/postgres-postgresql-downloads
 2. Download und unzip https://cloudstore.zih.tu-dresden.de/index.php/s/5nb2NdiZzHGBYiP
 3. open terminal, navigate to c:\Program Files\PostgreSQL\14\bin
-4. execute pg_restore -h localhost -f "path to omop_dump file"
+4. execute >>pg_restore -h localhost -f "path to omop_dump file"
 # ETL-Prozess
 
 [VM-Datenbank](https://cloudstore.zih.tu-dresden.de/index.php/s/5nb2NdiZzHGBYiP)
