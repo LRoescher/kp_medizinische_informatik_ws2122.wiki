@@ -1,3 +1,8 @@
+# PostgreSQL
+Aufsetzen der DB mit OHDSI Daten in Windows (linux analog):
+1. Donwload PostgreSQL installer und installieren. https://content-www.enterprisedb.com/downloads/postgres-postgresql-downloads
+2. Öffne pgadmin4
+3. 
 # ETL-Prozess
 
 [VM-Datenbank](https://cloudstore.zih.tu-dresden.de/index.php/s/5nb2NdiZzHGBYiP)
