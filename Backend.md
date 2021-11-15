@@ -33,6 +33,7 @@ Anleitung https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/2582210150
 4. check if ports in docker-compose.yml are free. ex. `ss | grep ':5310\|:9876'` should return nothing
 5. (follow readme.md) `docker-compose --env-file sample.env up -d` (sudo)
 6. Initialize CDM Schema (large) `source sample.env && sudo docker run --rm -it --network=ohdsi-omop-v5_default   -e PGPASSWORD=$OHDSI_ADMIN_PASSWORD   -e PGUSER=ohdsi_admin_user   -e PGHOST=omopdb   -e PGDATABASE=ohdsi   -e WEBAPI_URL=http://miracum-webtools:8080/WebAPI   harbor.miracum.org/miracum-etl/omop/init:v3.0.0-rc.1-cdm5.3.1`
+7. Verify http://localhost:9876/atlas
 
 
 
