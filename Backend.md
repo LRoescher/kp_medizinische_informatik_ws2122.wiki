@@ -23,6 +23,8 @@ Aufsetzen der DB mit OHDSI Daten in Windows (linux analog):
     * Visulaisierung mit z.B. DBeaver
 
 # OMOP-Stack - Docker
+Aufsetzen des OMOP Stacks mit Docker. Postgres wird dazu nur im Container benötigt. Die Services werden nach außen auf den Standard Ports exposed. Dazu dürfen die Ports nicht von einer anderen Anwendung belegt sein.
+
 Anleitung https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/25822101504/CourseNode/1633919792774819007/00_OMOP_Stack_aufsetzen.pdf
 ## Setup
 1. install docker https://docs.docker.com/engine/install/ and docker-compose https://docs.docker.com/compose/install/
