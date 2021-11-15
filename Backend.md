@@ -21,7 +21,19 @@ Aufsetzen der DB mit OHDSI Daten in Windows (linux analog):
     * Password: 'password'
     * Schema: p21_cdm 
     * Visulaisierung mit z.B. DBeaver
-  
+
+# OMOP-Stack - Docker
+Anleitung https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/25822101504/CourseNode/1633919792774819007/00_OMOP_Stack_aufsetzen.pdf
+## Setup
+1. install docker https://docs.docker.com/engine/install/ and docker-compose https://docs.docker.com/compose/install/
+2. verify installation with `sudo docker run hello world` and `docker-compose --version`
+3. clone omop repository and cd
+4. check if ports in docker-compose.yml are free. ex. `ss | grep '5310\|9876'` should return nothing
+5. (follow readme.md) `docker-compose --env-file sample.env up -d` (sudo)
+6. Initialize CDM Schema (large) `source sample.env && sudo docker run --rm -it --network=ohdsi-omop-v5_default   -e PGPASSWORD=$OHDSI_ADMIN_PASSWORD   -e PGUSER=ohdsi_admin_user   -e PGHOST=omopdb   -e PGDATABASE=ohdsi   -e WEBAPI_URL=http://miracum-webtools:8080/WebAPI   harbor.miracum.org/miracum-etl/omop/init:v3.0.0-rc.1-cdm5.3.1`
+
+
+
 # ETL-Prozess
 
 [VM-Datenbank](https://cloudstore.zih.tu-dresden.de/index.php/s/5nb2NdiZzHGBYiP)
