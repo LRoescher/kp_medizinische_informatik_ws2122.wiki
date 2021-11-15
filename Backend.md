@@ -26,7 +26,7 @@ Aufsetzen der DB mit OHDSI Daten in Windows (linux analog):
 Anleitung https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/25822101504/CourseNode/1633919792774819007/00_OMOP_Stack_aufsetzen.pdf
 ## Setup
 1. install docker https://docs.docker.com/engine/install/ and docker-compose https://docs.docker.com/compose/install/
-2. verify installation with `sudo docker run hello world` and `docker-compose --version`
+2. verify installation with `sudo docker run hello-world` and `docker-compose --version`
 3. clone omop repository `git clone https://gitlab.ukdd.de/gruhlmirk/ohdsi-omop-v5-qb1.git` and `cd`
 4. check if ports in docker-compose.yml are free. ex. `ss | grep ':5310\|:9876'` should return nothing
 5. (follow readme.md) `docker-compose --env-file sample.env up -d` (sudo)
