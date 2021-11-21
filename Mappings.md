@@ -14,5 +14,5 @@ Allerdings sind die Pseudo-Daten dafür zu schlecht. Es gibt End-Daten die zeitl
 ### TypeConcepts
 Anscheinend komplizierter. Müssen Fremdschlüssel zu anderen Concepts sein. Analog zu dem Diagnosis: ICD10GM -> SNOMED ID's, aber mit anderen Tabellen
 
-### Units
-Nur Ucum-Units verwenden.
+### Measurements
+Nur Ucum-Units verwenden. Das Feld "Is_Normal" können wir über "value_as_concept" (Positive, Negative) abbilden. Ggf. auch "value_as_test" etc. überschreiben, da dies die wichtigteste Information ist.
