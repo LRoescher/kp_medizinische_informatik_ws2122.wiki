@@ -53,3 +53,6 @@ Anleitung https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/2582210150
 
 
 # Entscheidungsbaum
+
+# Tests
+mit [PyTest](https://docs.pytest.org/en/6.2.x/)
