@@ -56,3 +56,4 @@ Anleitung https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/2582210150
 
 # Tests
 mit [PyTest](https://docs.pytest.org/en/6.2.x/)
+um daraus eine [html zu generieren](https://pypi.org/project/pytest-html/)
